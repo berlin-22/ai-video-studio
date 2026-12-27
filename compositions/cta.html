@@ -1,0 +1,186 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      font-family: "Inter", sans-serif;
+    }
+    .cta-stage {
+      position: absolute;
+      top: 295px;
+      left: 140px;
+      width: 800px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 22px;
+    }
+    .cta-logo-wrap {
+      width: 108px;
+      height: 108px;
+      border-radius: 28px;
+      padding: 6px;
+      background: linear-gradient(135deg, #8b5cf6, #3b82f6, #f5a03c);
+      box-shadow: 0 22px 48px rgba(59, 130, 246, 0.35);
+    }
+    .cta-logo {
+      width: 100%;
+      height: 100%;
+      border-radius: 22px;
+      display: block;
+    }
+    .cta-head {
+      font-family: "Archivo Black", "Inter", sans-serif;
+      font-size: 72px;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      color: #fafaf9;
+    }
+    .cta-word {
+      color: #f5a03c;
+    }
+    .follow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 40px;
+      border-radius: 999px;
+      background: #3b82f6;
+      color: #ffffff;
+      font-family: "Outfit", "Inter", sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      box-shadow: 0 18px 40px rgba(59, 130, 246, 0.45);
+    }
+    .comment-card {
+      width: 100%;
+      padding: 24px 26px;
+      border-radius: 26px;
+      background: #141926;
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      text-align: left;
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.5);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .cm-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: #94a3b8;
+      letter-spacing: 0.05em;
+    }
+    .cm-input-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-radius: 16px;
+      background: #0a0d16;
+      border: 1.5px solid rgba(245, 160, 60, 0.55);
+    }
+    .cm-typed {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: #f5a03c;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .cm-send {
+      padding: 10px 22px;
+      border-radius: 12px;
+      background: #3b82f6;
+      color: #ffffff;
+      font-size: 28px;
+      font-weight: 800;
+    }
+    .ref-pill {
+      padding: 14px 26px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #93c5fd;
+    }
+    .cta-sub {
+      font-size: 28px;
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+  </style>
+
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <div id="cta-stage" class="cta-stage">
+      <div id="cta-logo" class="cta-logo-wrap">
+        <img class="cta-logo" src="assets/freepi-icon.svg" alt="Freepi logo" />
+      </div>
+
+      <div id="cta-head" class="cta-head">
+        FOLLOW +<br />COMMENT <span class="cta-word" data-var-text="ctaKeyword">LINK</span>
+      </div>
+
+      <div id="follow-pill" class="follow-pill">
+        <span id="follow-text">+ Follow</span>
+      </div>
+
+      <div id="comment-card" class="comment-card">
+        <div class="cm-label">COMMENTS · DROP IT BELOW</div>
+        <div class="cm-input-row">
+          <span id="cm-typed" class="cm-typed" data-var-text="ctaKeyword">LINK</span>
+          <span id="cm-send" class="cm-send">Send ↑</span>
+        </div>
+      </div>
+
+      <div id="ref-pill" class="ref-pill" data-var-text="referralUrl">
+        freepi.ai/?ref=egxys6vn
+      </div>
+
+      <div id="cta-sub" class="cta-sub">I’ll send the free referral link straight to you.</div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cta-stage", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.0);
+    tl.fromTo("#cta-logo", { scale: 0.8, rotation: -8 }, { scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.6)" }, 0.1);
+    tl.fromTo("#follow-pill", { scale: 0.92 }, { scale: 1, duration: 0.25, ease: "back.out(1.6)" }, 0.85);
+    // Tap Follow animation synced to SFX pop (~1.25s)
+    tl.to("#follow-pill", { scale: 0.93, duration: 0.1, ease: "power2.in" }, 1.15);
+    tl.to(
+      "#follow-pill",
+      {
+        scale: 1.04,
+        backgroundColor: "#16a34a",
+        duration: 0.22,
+        ease: "back.out(1.8)",
+        onStart: () => {
+          document.getElementById("follow-text").textContent = "Following ✓";
+        },
+      },
+      1.26,
+    );
+    tl.to("#follow-pill", { scale: 1.0, duration: 0.2, ease: "power2.out" }, 1.5);
+    // Type "LINK" inside comment box
+    tl.fromTo("#comment-card", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 1.55);
+    tl.fromTo("#cm-typed", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.55, ease: "power2.out" }, 1.8);
+    // Send pop synced to chime SFX (~2.35s) — dark ink on amber for WCAG AAA contrast!
+    tl.to("#cm-send", { scale: 1.14, backgroundColor: "#f5a03c", color: "#07152b", duration: 0.16, ease: "back.out(1.8)" }, 2.35);
+    tl.to("#cm-send", { scale: 1.0, duration: 0.2, ease: "power2.out" }, 2.55);
+    // Hold referral link cleanly through end of video (8.086s)
+    tl.fromTo("#ref-pill", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 2.8);
+    tl.fromTo("#cta-sub", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, 3.1);
+    // Subtle pulse hold so last frame feels alive
+    tl.to("#follow-pill", { scale: 1.02, duration: 0.9, ease: "sine.inOut" }, 4.5);
+    tl.to("#follow-pill", { scale: 1.0, duration: 0.9, ease: "sine.inOut" }, 5.4);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

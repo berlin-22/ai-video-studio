@@ -1,0 +1,11 @@
+.tts_venv/
+.hyperframes/
+__pycache__/
+*.pyc
+audio/
+voice_samples/
+assets/final_mix.wav
+assets/vo_track.wav
+assets/bgm_track.wav
+assets/freepi-hero.png
+edit/verify/

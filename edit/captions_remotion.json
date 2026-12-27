@@ -1,0 +1,702 @@
+[
+  {
+    "text": "Stop",
+    "startMs": 120,
+    "endMs": 446,
+    "timestampMs": 120,
+    "confidence": 1.0
+  },
+  {
+    "text": " paying",
+    "startMs": 446,
+    "endMs": 907,
+    "timestampMs": 446,
+    "confidence": 1.0
+  },
+  {
+    "text": " for",
+    "startMs": 907,
+    "endMs": 1163,
+    "timestampMs": 907,
+    "confidence": 1.0
+  },
+  {
+    "text": " AI",
+    "startMs": 1163,
+    "endMs": 1344,
+    "timestampMs": 1163,
+    "confidence": 1.0
+  },
+  {
+    "text": " coding",
+    "startMs": 1344,
+    "endMs": 1804,
+    "timestampMs": 1344,
+    "confidence": 1.0
+  },
+  {
+    "text": " tools.",
+    "startMs": 1804,
+    "endMs": 2390,
+    "timestampMs": 1804,
+    "confidence": 1.0
+  },
+  {
+    "text": " Meet",
+    "startMs": 2390,
+    "endMs": 2716,
+    "timestampMs": 2390,
+    "confidence": 1.0
+  },
+  {
+    "text": " Freepi,",
+    "startMs": 2716,
+    "endMs": 3277,
+    "timestampMs": 2716,
+    "confidence": 1.0
+  },
+  {
+    "text": " a",
+    "startMs": 3277,
+    "endMs": 3428,
+    "timestampMs": 3277,
+    "confidence": 1.0
+  },
+  {
+    "text": " free",
+    "startMs": 3428,
+    "endMs": 3754,
+    "timestampMs": 3428,
+    "confidence": 1.0
+  },
+  {
+    "text": " AI",
+    "startMs": 3754,
+    "endMs": 3935,
+    "timestampMs": 3754,
+    "confidence": 1.0
+  },
+  {
+    "text": " coding",
+    "startMs": 3935,
+    "endMs": 4396,
+    "timestampMs": 3935,
+    "confidence": 1.0
+  },
+  {
+    "text": " agent",
+    "startMs": 4396,
+    "endMs": 4791,
+    "timestampMs": 4396,
+    "confidence": 1.0
+  },
+  {
+    "text": " in",
+    "startMs": 4791,
+    "endMs": 4972,
+    "timestampMs": 4791,
+    "confidence": 1.0
+  },
+  {
+    "text": " your",
+    "startMs": 4972,
+    "endMs": 5298,
+    "timestampMs": 4972,
+    "confidence": 1.0
+  },
+  {
+    "text": " terminal.",
+    "startMs": 5298,
+    "endMs": 6077,
+    "timestampMs": 5298,
+    "confidence": 1.0
+  },
+  {
+    "text": " Run",
+    "startMs": 6447,
+    "endMs": 6696,
+    "timestampMs": 6447,
+    "confidence": 1.0
+  },
+  {
+    "text": " one",
+    "startMs": 6696,
+    "endMs": 6945,
+    "timestampMs": 6696,
+    "confidence": 1.0
+  },
+  {
+    "text": " command.",
+    "startMs": 6945,
+    "endMs": 7644,
+    "timestampMs": 6945,
+    "confidence": 1.0
+  },
+  {
+    "text": " No",
+    "startMs": 7644,
+    "endMs": 7820,
+    "timestampMs": 7644,
+    "confidence": 1.0
+  },
+  {
+    "text": " credit",
+    "startMs": 7820,
+    "endMs": 8269,
+    "timestampMs": 7820,
+    "confidence": 1.0
+  },
+  {
+    "text": " card,",
+    "startMs": 8269,
+    "endMs": 8685,
+    "timestampMs": 8269,
+    "confidence": 1.0
+  },
+  {
+    "text": " no",
+    "startMs": 8685,
+    "endMs": 8862,
+    "timestampMs": 8685,
+    "confidence": 1.0
+  },
+  {
+    "text": " API",
+    "startMs": 8862,
+    "endMs": 9111,
+    "timestampMs": 8862,
+    "confidence": 1.0
+  },
+  {
+    "text": " key.",
+    "startMs": 9111,
+    "endMs": 9547,
+    "timestampMs": 9111,
+    "confidence": 1.0
+  },
+  {
+    "text": " Free",
+    "startMs": 9547,
+    "endMs": 9865,
+    "timestampMs": 9547,
+    "confidence": 1.0
+  },
+  {
+    "text": " models",
+    "startMs": 9865,
+    "endMs": 10314,
+    "timestampMs": 9865,
+    "confidence": 1.0
+  },
+  {
+    "text": " every",
+    "startMs": 10314,
+    "endMs": 10699,
+    "timestampMs": 10314,
+    "confidence": 1.0
+  },
+  {
+    "text": " day",
+    "startMs": 10699,
+    "endMs": 10948,
+    "timestampMs": 10699,
+    "confidence": 1.0
+  },
+  {
+    "text": " right",
+    "startMs": 10948,
+    "endMs": 11333,
+    "timestampMs": 10948,
+    "confidence": 1.0
+  },
+  {
+    "text": " inside",
+    "startMs": 11333,
+    "endMs": 11782,
+    "timestampMs": 11333,
+    "confidence": 1.0
+  },
+  {
+    "text": " your",
+    "startMs": 11782,
+    "endMs": 12100,
+    "timestampMs": 11782,
+    "confidence": 1.0
+  },
+  {
+    "text": " terminal.",
+    "startMs": 12100,
+    "endMs": 12860,
+    "timestampMs": 12100,
+    "confidence": 1.0
+  },
+  {
+    "text": " It",
+    "startMs": 13260,
+    "endMs": 13431,
+    "timestampMs": 13260,
+    "confidence": 1.0
+  },
+  {
+    "text": " reads",
+    "startMs": 13431,
+    "endMs": 13803,
+    "timestampMs": 13431,
+    "confidence": 1.0
+  },
+  {
+    "text": " files,",
+    "startMs": 13803,
+    "endMs": 14271,
+    "timestampMs": 13803,
+    "confidence": 1.0
+  },
+  {
+    "text": " edits",
+    "startMs": 14271,
+    "endMs": 14643,
+    "timestampMs": 14271,
+    "confidence": 1.0
+  },
+  {
+    "text": " code,",
+    "startMs": 14643,
+    "endMs": 15046,
+    "timestampMs": 14643,
+    "confidence": 1.0
+  },
+  {
+    "text": " runs",
+    "startMs": 15046,
+    "endMs": 15355,
+    "timestampMs": 15046,
+    "confidence": 1.0
+  },
+  {
+    "text": " tests,",
+    "startMs": 15355,
+    "endMs": 15822,
+    "timestampMs": 15355,
+    "confidence": 1.0
+  },
+  {
+    "text": " searches",
+    "startMs": 15822,
+    "endMs": 16377,
+    "timestampMs": 15822,
+    "confidence": 1.0
+  },
+  {
+    "text": " the",
+    "startMs": 16377,
+    "endMs": 16619,
+    "timestampMs": 16377,
+    "confidence": 1.0
+  },
+  {
+    "text": " web,",
+    "startMs": 16619,
+    "endMs": 16955,
+    "timestampMs": 16619,
+    "confidence": 1.0
+  },
+  {
+    "text": " and",
+    "startMs": 16955,
+    "endMs": 17196,
+    "timestampMs": 16955,
+    "confidence": 1.0
+  },
+  {
+    "text": " even",
+    "startMs": 17196,
+    "endMs": 17504,
+    "timestampMs": 17196,
+    "confidence": 1.0
+  },
+  {
+    "text": " builds",
+    "startMs": 17504,
+    "endMs": 17939,
+    "timestampMs": 17504,
+    "confidence": 1.0
+  },
+  {
+    "text": " images",
+    "startMs": 17939,
+    "endMs": 18374,
+    "timestampMs": 17939,
+    "confidence": 1.0
+  },
+  {
+    "text": " from",
+    "startMs": 18374,
+    "endMs": 18682,
+    "timestampMs": 18374,
+    "confidence": 1.0
+  },
+  {
+    "text": " one",
+    "startMs": 18682,
+    "endMs": 18924,
+    "timestampMs": 18682,
+    "confidence": 1.0
+  },
+  {
+    "text": " prompt.",
+    "startMs": 18924,
+    "endMs": 19539,
+    "timestampMs": 18924,
+    "confidence": 1.0
+  },
+  {
+    "text": " Over",
+    "startMs": 19939,
+    "endMs": 20241,
+    "timestampMs": 19939,
+    "confidence": 1.0
+  },
+  {
+    "text": " sixty-nine",
+    "startMs": 20241,
+    "endMs": 20842,
+    "timestampMs": 20241,
+    "confidence": 1.0
+  },
+  {
+    "text": " thousand",
+    "startMs": 20842,
+    "endMs": 21386,
+    "timestampMs": 20842,
+    "confidence": 1.0
+  },
+  {
+    "text": " downloads",
+    "startMs": 21386,
+    "endMs": 21988,
+    "timestampMs": 21386,
+    "confidence": 1.0
+  },
+  {
+    "text": " and",
+    "startMs": 21988,
+    "endMs": 22224,
+    "timestampMs": 21988,
+    "confidence": 1.0
+  },
+  {
+    "text": " six",
+    "startMs": 22224,
+    "endMs": 22460,
+    "timestampMs": 22224,
+    "confidence": 1.0
+  },
+  {
+    "text": " point",
+    "startMs": 22460,
+    "endMs": 22825,
+    "timestampMs": 22460,
+    "confidence": 1.0
+  },
+  {
+    "text": " five",
+    "startMs": 22825,
+    "endMs": 23127,
+    "timestampMs": 22825,
+    "confidence": 1.0
+  },
+  {
+    "text": " trillion",
+    "startMs": 23127,
+    "endMs": 23671,
+    "timestampMs": 23127,
+    "confidence": 1.0
+  },
+  {
+    "text": " tokens",
+    "startMs": 23671,
+    "endMs": 24097,
+    "timestampMs": 23671,
+    "confidence": 1.0
+  },
+  {
+    "text": " processed,",
+    "startMs": 24097,
+    "endMs": 24791,
+    "timestampMs": 24097,
+    "confidence": 1.0
+  },
+  {
+    "text": " funded",
+    "startMs": 24791,
+    "endMs": 25217,
+    "timestampMs": 24791,
+    "confidence": 1.0
+  },
+  {
+    "text": " by",
+    "startMs": 25217,
+    "endMs": 25385,
+    "timestampMs": 25217,
+    "confidence": 1.0
+  },
+  {
+    "text": " tasteful",
+    "startMs": 25385,
+    "endMs": 25929,
+    "timestampMs": 25385,
+    "confidence": 1.0
+  },
+  {
+    "text": " terminal",
+    "startMs": 25929,
+    "endMs": 26473,
+    "timestampMs": 25929,
+    "confidence": 1.0
+  },
+  {
+    "text": " ads.",
+    "startMs": 26473,
+    "endMs": 26886,
+    "timestampMs": 26473,
+    "confidence": 1.0
+  },
+  {
+    "text": " Great",
+    "startMs": 27286,
+    "endMs": 27641,
+    "timestampMs": 27286,
+    "confidence": 1.0
+  },
+  {
+    "text": " for",
+    "startMs": 27641,
+    "endMs": 27870,
+    "timestampMs": 27641,
+    "confidence": 1.0
+  },
+  {
+    "text": " side",
+    "startMs": 27870,
+    "endMs": 28163,
+    "timestampMs": 27870,
+    "confidence": 1.0
+  },
+  {
+    "text": " projects,",
+    "startMs": 28163,
+    "endMs": 28782,
+    "timestampMs": 28163,
+    "confidence": 1.0
+  },
+  {
+    "text": " learning,",
+    "startMs": 28782,
+    "endMs": 29401,
+    "timestampMs": 28782,
+    "confidence": 1.0
+  },
+  {
+    "text": " and",
+    "startMs": 29401,
+    "endMs": 29631,
+    "timestampMs": 29401,
+    "confidence": 1.0
+  },
+  {
+    "text": " fast",
+    "startMs": 29631,
+    "endMs": 29924,
+    "timestampMs": 29631,
+    "confidence": 1.0
+  },
+  {
+    "text": " prototyping.",
+    "startMs": 29924,
+    "endMs": 30789,
+    "timestampMs": 29924,
+    "confidence": 1.0
+  },
+  {
+    "text": " Zero",
+    "startMs": 30789,
+    "endMs": 31082,
+    "timestampMs": 30789,
+    "confidence": 1.0
+  },
+  {
+    "text": " setup,",
+    "startMs": 31082,
+    "endMs": 31527,
+    "timestampMs": 31082,
+    "confidence": 1.0
+  },
+  {
+    "text": " instant",
+    "startMs": 31527,
+    "endMs": 31999,
+    "timestampMs": 31527,
+    "confidence": 1.0
+  },
+  {
+    "text": " coding.",
+    "startMs": 31999,
+    "endMs": 32584,
+    "timestampMs": 31999,
+    "confidence": 1.0
+  },
+  {
+    "text": " Want",
+    "startMs": 32954,
+    "endMs": 33246,
+    "timestampMs": 32954,
+    "confidence": 1.0
+  },
+  {
+    "text": " my",
+    "startMs": 33246,
+    "endMs": 33409,
+    "timestampMs": 33246,
+    "confidence": 1.0
+  },
+  {
+    "text": " referral",
+    "startMs": 33409,
+    "endMs": 33936,
+    "timestampMs": 33409,
+    "confidence": 1.0
+  },
+  {
+    "text": " link",
+    "startMs": 33936,
+    "endMs": 34228,
+    "timestampMs": 33936,
+    "confidence": 1.0
+  },
+  {
+    "text": " to",
+    "startMs": 34228,
+    "endMs": 34391,
+    "timestampMs": 34228,
+    "confidence": 1.0
+  },
+  {
+    "text": " try",
+    "startMs": 34391,
+    "endMs": 34620,
+    "timestampMs": 34391,
+    "confidence": 1.0
+  },
+  {
+    "text": " Freepi",
+    "startMs": 34620,
+    "endMs": 35032,
+    "timestampMs": 34620,
+    "confidence": 1.0
+  },
+  {
+    "text": " free?",
+    "startMs": 35032,
+    "endMs": 35496,
+    "timestampMs": 35032,
+    "confidence": 1.0
+  },
+  {
+    "text": " Follow",
+    "startMs": 35496,
+    "endMs": 35909,
+    "timestampMs": 35496,
+    "confidence": 1.0
+  },
+  {
+    "text": " this",
+    "startMs": 35909,
+    "endMs": 36201,
+    "timestampMs": 35909,
+    "confidence": 1.0
+  },
+  {
+    "text": " page",
+    "startMs": 36201,
+    "endMs": 36494,
+    "timestampMs": 36201,
+    "confidence": 1.0
+  },
+  {
+    "text": " and",
+    "startMs": 36494,
+    "endMs": 36723,
+    "timestampMs": 36494,
+    "confidence": 1.0
+  },
+  {
+    "text": " comment",
+    "startMs": 36723,
+    "endMs": 37193,
+    "timestampMs": 36723,
+    "confidence": 1.0
+  },
+  {
+    "text": " LINK",
+    "startMs": 37193,
+    "endMs": 37486,
+    "timestampMs": 37193,
+    "confidence": 1.0
+  },
+  {
+    "text": " below,",
+    "startMs": 37486,
+    "endMs": 37929,
+    "timestampMs": 37486,
+    "confidence": 1.0
+  },
+  {
+    "text": " and",
+    "startMs": 37929,
+    "endMs": 38158,
+    "timestampMs": 37929,
+    "confidence": 1.0
+  },
+  {
+    "text": " I",
+    "startMs": 38158,
+    "endMs": 38293,
+    "timestampMs": 38158,
+    "confidence": 1.0
+  },
+  {
+    "text": " will",
+    "startMs": 38293,
+    "endMs": 38586,
+    "timestampMs": 38293,
+    "confidence": 1.0
+  },
+  {
+    "text": " send",
+    "startMs": 38586,
+    "endMs": 38878,
+    "timestampMs": 38586,
+    "confidence": 1.0
+  },
+  {
+    "text": " it",
+    "startMs": 38878,
+    "endMs": 39040,
+    "timestampMs": 38878,
+    "confidence": 1.0
+  },
+  {
+    "text": " right",
+    "startMs": 39040,
+    "endMs": 39394,
+    "timestampMs": 39040,
+    "confidence": 1.0
+  },
+  {
+    "text": " over.",
+    "startMs": 39394,
+    "endMs": 39857,
+    "timestampMs": 39394,
+    "confidence": 1.0
+  }
+]

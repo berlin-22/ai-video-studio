@@ -1,0 +1,334 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"brandName","type":"string","label":"Brand Name","default":"Freepi"},
+    {"id":"referralUrl","type":"string","label":"Referral URL","default":"freepi.ai/?ref=egxys6vn"},
+    {"id":"ctaKeyword","type":"string","label":"Comment Keyword","default":"LINK"},
+    {"id":"accentBlue","type":"color","label":"Accent Blue","default":"#3B82F6"},
+    {"id":"accentAmber","type":"color","label":"Accent Amber","default":"#F5A03C"},
+    {"id":"accentMint","type":"color","label":"Accent Mint","default":"#3EC5A8"},
+    {"id":"accentPurple","type":"color","label":"Accent Purple","default":"#8B5CF6"}
+  ]'
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Freepi — Free AI Coding Agent Reel</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #07080c;
+        color: #fafaf9;
+        font-family: "Inter", sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+      #bg-layer {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        background:
+          radial-gradient(640px 520px at 18% 16%, rgba(139, 92, 246, 0.24), transparent 70%),
+          radial-gradient(620px 520px at 84% 28%, rgba(59, 130, 246, 0.22), transparent 72%),
+          radial-gradient(640px 560px at 50% 82%, rgba(245, 160, 60, 0.16), transparent 70%),
+          linear-gradient(180deg, #07080d 0%, #0b0e18 48%, #07080c 100%);
+      }
+      #bg-grid {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+        background-size: 64px 64px;
+        opacity: 0.7;
+      }
+      #brand-rail {
+        position: absolute;
+        top: 190px;
+        left: 140px;
+        width: 800px;
+        z-index: 5;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        opacity: 0.92;
+      }
+      .rail-left {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .rail-logo {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        display: block;
+      }
+      .rail-name {
+        font-family: "Outfit", "Inter", sans-serif;
+        font-weight: 700;
+        font-size: 30px;
+        letter-spacing: -0.02em;
+        color: #fafaf9;
+      }
+      .rail-tag {
+        font-family: "JetBrains Mono", "Space Mono", monospace;
+        font-size: 22px;
+        color: #3ec5a8;
+        padding: 8px 16px;
+        border: 1px solid rgba(62, 197, 168, 0.35);
+        background: rgba(62, 197, 168, 0.1);
+        border-radius: 999px;
+      }
+      #progress-wrap {
+        position: absolute;
+        top: 256px;
+        left: 140px;
+        width: 800px;
+        height: 5px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.1);
+        overflow: hidden;
+        z-index: 5;
+      }
+      #progress-fill {
+        width: 100%;
+        height: 100%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, #8b5cf6 0%, #3b82f6 50%, #f5a03c 100%);
+        transform-origin: left center;
+      }
+      .amb-card {
+        position: absolute;
+        border-radius: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Archivo Black", sans-serif;
+        opacity: 0.18;
+      }
+      #amb-1 {
+        width: 118px;
+        height: 118px;
+        left: 86px;
+        top: 1400px;
+        background: #8b5cf6;
+        color: #07080c;
+        font-size: 62px;
+      }
+      #amb-2 {
+        width: 96px;
+        height: 96px;
+        right: 96px;
+        top: 1490px;
+        background: #3ec5a8;
+        color: #07080c;
+        font-size: 52px;
+        border-radius: 999px;
+      }
+      #amb-3 {
+        width: 84px;
+        height: 84px;
+        left: 240px;
+        top: 1620px;
+        background: #f5a03c;
+        color: #07080c;
+        font-size: 46px;
+      }
+      #amb-4 {
+        width: 108px;
+        height: 108px;
+        right: 220px;
+        top: 1680px;
+        background: #3b82f6;
+        color: #07080c;
+        font-size: 56px;
+        border-radius: 24px;
+      }
+      #amb-bar {
+        position: absolute;
+        top: 1325px;
+        left: 140px;
+        width: 800px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.18), transparent);
+      }
+      .scene-host {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        z-index: 10;
+      }
+      #captions {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        z-index: 40;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="40.957"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg-layer" data-layout-ignore="true"></div>
+      <div id="bg-grid" data-layout-ignore="true"></div>
+      <div id="amb-bar" data-layout-ignore="true"></div>
+      <div id="amb-1" class="amb-card" data-layout-ignore="true">π</div>
+      <div id="amb-2" class="amb-card" data-layout-ignore="true">{}</div>
+      <div id="amb-3" class="amb-card" data-layout-ignore="true">$_</div>
+      <div id="amb-4" class="amb-card" data-layout-ignore="true">✦</div>
+
+      <div id="brand-rail" data-layout-ignore="true">
+        <div class="rail-left">
+          <img class="rail-logo" src="assets/freepi-icon.svg" alt="Freepi logo" />
+          <span class="rail-name" data-var-text="brandName">Freepi</span>
+        </div>
+        <span class="rail-tag">FREE AI CLI</span>
+      </div>
+      <div id="progress-wrap" data-layout-ignore="true">
+        <div id="progress-fill"></div>
+      </div>
+
+      <div
+        id="hook"
+        class="scene-host clip"
+        data-composition-id="hook"
+        data-composition-src="compositions/hook.html"
+        data-start="0.0"
+        data-duration="6.327"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="terminal"
+        class="scene-host clip"
+        data-composition-id="terminal"
+        data-composition-src="compositions/terminal.html"
+        data-start="6.327"
+        data-duration="6.813"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="showcase"
+        class="scene-host clip"
+        data-composition-id="showcase"
+        data-composition-src="compositions/showcase.html"
+        data-start="13.14"
+        data-duration="6.679"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="proof"
+        class="scene-host clip"
+        data-composition-id="proof"
+        data-composition-src="compositions/proof.html"
+        data-start="19.819"
+        data-duration="7.347"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="tip"
+        class="scene-host clip"
+        data-composition-id="tip"
+        data-composition-src="compositions/tip.html"
+        data-start="27.166"
+        data-duration="5.668"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="cta"
+        class="scene-host clip"
+        data-composition-id="cta"
+        data-composition-src="compositions/cta.html"
+        data-start="32.834"
+        data-duration="8.123"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <div
+        id="captions"
+        class="clip"
+        data-composition-id="captions"
+        data-composition-src="compositions/captions.html"
+        data-start="0"
+        data-duration="40.957"
+        data-track-index="2"
+        data-track-kind="captions"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <audio
+        id="final-mix"
+        class="clip"
+        src="assets/final_mix.wav"
+        data-start="0"
+        data-duration="40.957"
+        data-volume="1"
+        data-track-index="3"
+      ></audio>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(
+        "#progress-fill",
+        { scaleX: 0 },
+        { scaleX: 1, duration: 40.81, ease: "none" },
+        0,
+      );
+      tl.fromTo("#amb-1", { y: 0, rotation: -12 }, { y: -36, rotation: 8, duration: 40.81, ease: "sine.inOut" }, 0);
+      tl.fromTo("#amb-2", { y: 0, rotation: 10 }, { y: -44, rotation: -10, duration: 40.81, ease: "sine.inOut" }, 0);
+      tl.fromTo("#amb-3", { y: 0, rotation: 6 }, { y: -28, rotation: -14, duration: 40.81, ease: "sine.inOut" }, 0);
+      tl.fromTo("#amb-4", { y: 0, rotation: -8 }, { y: -38, rotation: 12, duration: 40.81, ease: "sine.inOut" }, 0);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

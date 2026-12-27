@@ -1,0 +1,200 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      font-family: "Inter", sans-serif;
+    }
+    .term-stage {
+      position: absolute;
+      top: 300px;
+      left: 140px;
+      width: 800px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .term-eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #60a5fa;
+    }
+    .term-heading {
+      font-family: "Archivo Black", "Inter", sans-serif;
+      font-size: 68px;
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      color: #fafaf9;
+    }
+    .term-win {
+      width: 100%;
+      border-radius: 26px;
+      background: #0d111a;
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+      box-shadow: 0 30px 64px rgba(0, 0, 0, 0.52);
+    }
+    .term-bar {
+      padding: 16px 22px;
+      background: #151b28;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+    }
+    .dot-r { background: #ff5f56; }
+    .dot-y { background: #ffbd2e; }
+    .dot-g { background: #27c93f; }
+    .term-title {
+      margin-left: 10px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 21px;
+      color: #94a3b8;
+    }
+    .term-body {
+      padding: 28px 26px 30px;
+      font-family: "JetBrains Mono", monospace;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .cmd-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 31px;
+      font-weight: 700;
+      color: #fafaf9;
+    }
+    .prompt-sym {
+      color: #3ec5a8;
+    }
+    .cmd-clip {
+      overflow: hidden;
+      white-space: nowrap;
+      display: inline-block;
+    }
+    .cursor {
+      display: inline-block;
+      width: 14px;
+      height: 32px;
+      border-radius: 3px;
+      background: #3b82f6;
+      flex-shrink: 0;
+    }
+    .agent-banner {
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(59, 130, 246, 0.12);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      font-size: 23px;
+      color: #bfdbfe;
+      line-height: 1.35;
+    }
+    .term-checks {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .chk-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 22px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 30px;
+      font-weight: 700;
+      color: #fafaf9;
+    }
+    .chk-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(62, 197, 168, 0.18);
+      border: 1.5px solid #3ec5a8;
+      color: #3ec5a8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="terminal" data-width="1080" data-height="1920">
+    <div id="term-stage" class="term-stage">
+      <div id="term-eye" class="term-eyebrow">STEP 01 · ONE COMMAND</div>
+      <div id="term-head" class="term-heading">Run it right in<br />your terminal.</div>
+
+      <div id="term-win" class="term-win">
+        <div class="term-bar">
+          <span class="dot dot-r"></span>
+          <span class="dot dot-y"></span>
+          <span class="dot dot-g"></span>
+          <span class="term-title">~/my-project — zsh</span>
+        </div>
+        <div class="term-body">
+          <div class="cmd-row">
+            <span class="prompt-sym">$</span>
+            <span id="term-cmd" class="cmd-clip">npx -y free-pi-cli@latest</span>
+            <span id="term-cur" class="cursor"></span>
+          </div>
+          <div id="term-banner" class="agent-banner">
+            › π Freepi · DeepSeek V4.1 Flash [Free]
+          </div>
+        </div>
+      </div>
+
+      <div class="term-checks">
+        <div id="chk-1" class="chk-item">
+          <span class="chk-badge">✓</span>
+          <span>No credit card required</span>
+        </div>
+        <div id="chk-2" class="chk-item">
+          <span class="chk-badge">✓</span>
+          <span>No API key needed</span>
+        </div>
+        <div id="chk-3" class="chk-item">
+          <span class="chk-badge">✓</span>
+          <span>Free models every day</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#term-stage", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.0);
+    // Smooth command clip reveal (no layout left/width animation: use clip-path!)
+    tl.fromTo(
+      "#term-cmd",
+      { clipPath: "inset(0 100% 0 0)" },
+      { clipPath: "inset(0 0% 0 0)", duration: 1.05, ease: "power2.inOut" },
+      0.28,
+    );
+    // Subtle deterministic cursor blink cycles (no repeat: -1)
+    for (let i = 0; i < 6; i++) {
+      tl.fromTo("#term-cur", { opacity: 1 }, { opacity: 0.15, duration: 0.45, ease: "steps(1)", immediateRender: i === 0 }, 0.25 + i * 0.9);
+      tl.fromTo("#term-cur", { opacity: 0.15 }, { opacity: 1, duration: 0.45, ease: "steps(1)", immediateRender: false }, 0.7 + i * 0.9);
+    }
+    tl.fromTo("#term-banner", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 1.45);
+    // Checklist hits timed to VO ("No credit card" ~1.3s, "no API key" ~2.4s, "Free models" ~3.3s)
+    tl.fromTo("#chk-1", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.32, ease: "power3.out" }, 1.65);
+    tl.fromTo("#chk-2", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.32, ease: "power3.out" }, 2.55);
+    tl.fromTo("#chk-3", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.32, ease: "power3.out" }, 3.45);
+    tl.fromTo("#term-stage", { opacity: 1, y: 0 }, { opacity: 0, y: -24, duration: 0.26, ease: "power2.in", immediateRender: false }, 6.47);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["terminal"] = tl;
+  </script>
+</template>

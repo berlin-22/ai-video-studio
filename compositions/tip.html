@@ -1,0 +1,124 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      font-family: "Inter", sans-serif;
+    }
+    .tip-stage {
+      position: absolute;
+      top: 315px;
+      left: 140px;
+      width: 800px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .tip-badge {
+      align-self: flex-start;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: rgba(62, 197, 168, 0.16);
+      border: 1.5px solid rgba(62, 197, 168, 0.55);
+      color: #6ee7b7;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    .tip-title {
+      font-family: "Archivo Black", "Inter", sans-serif;
+      font-size: 70px;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      color: #fafaf9;
+    }
+    .tip-accent {
+      color: #f5a03c;
+    }
+    .use-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .use-card {
+      padding: 26px 28px;
+      border-radius: 24px;
+      background: rgba(15, 20, 34, 0.88);
+      border: 1.5px solid rgba(255, 255, 255, 0.13);
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    .use-num {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .n1 { background: rgba(59, 130, 246, 0.22); color: #93c5fd; border: 1.5px solid rgba(59, 130, 246, 0.5); }
+    .n2 { background: rgba(139, 92, 246, 0.22); color: #c4b5fd; border: 1.5px solid rgba(139, 92, 246, 0.5); }
+    .n3 { background: rgba(245, 160, 60, 0.22); color: #fcd34d; border: 1.5px solid rgba(245, 160, 60, 0.5); }
+    .use-text {
+      font-size: 36px;
+      font-weight: 800;
+      color: #fafaf9;
+      letter-spacing: -0.015em;
+    }
+    .use-sub {
+      font-size: 24px;
+      color: #94a3b8;
+      margin-top: 4px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="tip" data-width="1080" data-height="1920">
+    <div id="tip-stage" class="tip-stage">
+      <div class="tip-badge">BEST FOR</div>
+      <div class="tip-title">Zero setup.<br /><span class="tip-accent">Instant coding.</span></div>
+
+      <div class="use-list">
+        <div id="u-1" class="use-card">
+          <span class="use-num n1">01</span>
+          <div>
+            <div class="use-text">Side projects &amp; MVPs</div>
+            <div class="use-sub">Ship weekend builds faster</div>
+          </div>
+        </div>
+        <div id="u-2" class="use-card">
+          <span class="use-num n2">02</span>
+          <div>
+            <div class="use-text">Learning &amp; debugging</div>
+            <div class="use-sub">Understand code &amp; fix errors</div>
+          </div>
+        </div>
+        <div id="u-3" class="use-card">
+          <span class="use-num n3">03</span>
+          <div>
+            <div class="use-text">Fast prototyping</div>
+            <div class="use-sub">Test ideas with zero API bills</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#tip-stage", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 0.0);
+    tl.fromTo("#u-1", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.32, ease: "power3.out" }, 0.55);
+    tl.fromTo("#u-2", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.32, ease: "power3.out" }, 1.55);
+    tl.fromTo("#u-3", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.32, ease: "power3.out" }, 2.65);
+    tl.fromTo("#tip-stage", { opacity: 1, y: 0 }, { opacity: 0, y: -24, duration: 0.26, ease: "power2.in", immediateRender: false }, 5.33);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["tip"] = tl;
+  </script>
+</template>
